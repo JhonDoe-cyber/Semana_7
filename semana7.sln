@@ -1,0 +1,35 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "semana7", "semana7\semana7.pyproj", "{14DA0746-4773-419C-A0DF-E5C36BB0FD48}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "semana 7 par1", "semana 7 par1\semana 7 par1.pyproj", "{9EC912CC-AA94-4FF9-8EED-1644A9EB7DD6}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "juego", "juego\juego.pyproj", "{CA4C5F28-430D-4C75-9D52-5624F576FDB1}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "semana7 parte2", "semana7 parte2\semana7 parte2.pyproj", "{725CCD8A-4511-46F0-BA14-490642091C1D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{14DA0746-4773-419C-A0DF-E5C36BB0FD48}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{14DA0746-4773-419C-A0DF-E5C36BB0FD48}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9EC912CC-AA94-4FF9-8EED-1644A9EB7DD6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9EC912CC-AA94-4FF9-8EED-1644A9EB7DD6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA4C5F28-430D-4C75-9D52-5624F576FDB1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA4C5F28-430D-4C75-9D52-5624F576FDB1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{725CCD8A-4511-46F0-BA14-490642091C1D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{725CCD8A-4511-46F0-BA14-490642091C1D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E401BB9E-67E9-49FF-813C-8972EE26648B}
+	EndGlobalSection
+EndGlobal
